@@ -1,0 +1,6 @@
+{
+  "name": "Netflix Cinematic UI",
+  "description": "An immersive, beautifully responsive interactive clone of the Netflix web platform with multi-screen navigation, interactive movie detail pages, dynamic search, profile switcher, and FAQ accordions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
